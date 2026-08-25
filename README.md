@@ -8,7 +8,6 @@ SmartHealth is a relational database management system designed to streamline cl
 ## 📊 Database Architecture (EER Diagram)
 *Below is the visual relationship mapping of the database tables, showcasing primary and foreign key constraints.*
 
-![Database Schema](schema_diagram.png)
 
 ### Core Entities & Relationships:
 *   **doctor:** Stores medical practitioner profiles, specialties, and contact details.
