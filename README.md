@@ -5,9 +5,6 @@ A MySQL database management system for a medical appointment and billing system.
 ## 📌 Project Overview
 SmartHealth is a relational database management system designed to streamline clinic operations, manage doctor schedules, and track patient billing. Developed using MySQL, this project optimizes hospital administration workflows by linking patient appointments directly with doctor availability and financial transactions.
 
-## 📊 Database Architecture (EER Diagram)
-*Below is the visual relationship mapping of the database tables, showcasing primary and foreign key constraints.*
-
 
 ### Core Entities & Relationships:
 *   **doctor:** Stores medical practitioner profiles, specialties, and contact details.
